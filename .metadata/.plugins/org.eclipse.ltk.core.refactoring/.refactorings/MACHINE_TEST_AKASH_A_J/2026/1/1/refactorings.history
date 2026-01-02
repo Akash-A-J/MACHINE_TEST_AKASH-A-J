@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;pages.Login.java&apos; to &apos;LoginTest.java&apos;&#x0D;&#x0A;- Original project: &apos;MACHINE_TEST_AKASH_A_J&apos;&#x0D;&#x0A;- Original element: &apos;pages.Login.java&apos;&#x0D;&#x0A;- Renamed element: &apos;pages.LoginTest.java&apos;" description="Rename compilation unit &apos;Login.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;pages{Login.java" name="LoginTest.java" references="false" stamp="1767344899841" version="1.0"/>
+</session>

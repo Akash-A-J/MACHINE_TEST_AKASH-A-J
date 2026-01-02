@@ -1,0 +1,42 @@
+package testcases;
+
+import java.io.IOException;
+
+import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import base.TestBase;
+import pages.LoginTest;
+import pages.SellerDashboard;
+import utility.ExcelUtility;
+
+public class TestCases extends TestBase{
+	LoginTest obj;
+	SellerDashboard sobj;
+	@BeforeClass
+	public void setup() {
+		obj=new LoginTest(driver);
+		sobj=new SellerDashboard(driver);
+	}
+	@Test
+	public void tc_001() throws IOException {
+		obj.signup();
+		obj.usrname(ExcelUtility.readExcel(0, 0));
+		obj.passw(ExcelUtility.readExcel(0, 1));
+		obj.clksignin();
+	}
+	@Test
+	public void tc_002() {
+		Assert.assertTrue(sobj.dashview());
+		sobj.dashclk();
+		sobj.addprobtn();
+		sobj.prdname("CMF");
+		sobj.cat("earbuds");
+		sobj.tag("best seller!");
+		sobj.des("CMF Buds are a line of affordable wireless earbuds from CMF by Nothing, known for their vibrant designs, solid build quality");
+		sobj.price("3000");
+		sobj.dis("3%");
+	}
+	
+}

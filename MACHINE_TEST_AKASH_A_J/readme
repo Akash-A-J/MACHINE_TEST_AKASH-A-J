@@ -1,0 +1,29 @@
+In here i perform:
+1. Perform seller login with valid credentials and validate successful login.
+2. Perform seller login with invalid credentials and validate error message.
+3. Navigate to the seller product list page.
+4. Add a product with minimum fields (Product Name, Price).
+5. Use explicit wait for at least one element.
+6. Execute tests using TestNG XML.
+MACHINE_TEST_AKASH_A_J
+	|
+	|-src/test/java
+	|	|-base
+	|	|-pages
+	|	|-testcases
+	|	|-utility
+	|
+	|-src/test/resources
+	|			|-config.properties
+	|			|-Excelfile
+	|
+	|-testoutput
+	|-pom.xml			
+	|-testng.xml
+	
+List all the software, tools, and libraries required to run the project.
+
+*   JDK (Java Development Kit) version 21
+*   Apache Maven (and add dependencies in it)
+*   Chrome, Firefox, or Edge browsers installed (depending on the project's configuration)
+*   A code editor or IDE (e.g. eclipse)

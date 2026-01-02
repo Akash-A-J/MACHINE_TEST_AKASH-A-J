@@ -1,0 +1,37 @@
+package testcases;
+
+import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import base.TestBase;
+import pages.LoginTest;
+import pages.SellerDashboard;
+
+public class TestCases extends TestBase{
+	LoginTest obj;
+	SellerDashboard sobj;
+	@BeforeClass
+	public void setup() {
+		obj=new LoginTest(driver);
+		sobj=new SellerDashboard(driver);
+	}
+	@Test
+	public void tc_001() {
+		obj.signup();
+		obj.usrname("alex@example.com");
+		obj.passw("alex123");
+		obj.clksignin();
+	}
+	@Test
+	public void tc_002() {
+		Assert.assertTrue(sobj.dashview());
+		sobj.dashclk();
+		sobj.addprobtn();
+		sobj.prdname("CMF");
+		sobj.cat("earbuds");
+		sobj.tag("best seller!");
+		sobj.dis("CMF Buds are a line of affordable wireless earbuds from CMF by Nothing, known for their vibrant designs, solid build quality");
+	}
+	
+}

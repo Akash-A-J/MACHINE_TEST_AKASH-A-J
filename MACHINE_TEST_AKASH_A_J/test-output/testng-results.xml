@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-02T18:12:13 IST" name="Default suite" finished-at="2026-01-02T18:12:21 IST" duration-ms="7728">
+    <groups>
+    </groups>
+    <test started-at="2026-01-02T18:12:13 IST" name="Default test" finished-at="2026-01-02T18:12:21 IST" duration-ms="7728">
+      <class name="testcases.TestCases">
+        <test-method is-config="true" signature="brow()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:13 IST" name="brow" finished-at="2026-01-02T18:12:15 IST" duration-ms="1841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- brow -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:15 IST" name="setup" finished-at="2026-01-02T18:12:15 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tc_001()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:15 IST" name="tc_001" finished-at="2026-01-02T18:12:16 IST" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_001 -->
+        <test-method signature="tc_002()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:16 IST" name="tc_002" finished-at="2026-01-02T18:12:16 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_002 -->
+        <test-method signature="tc_003()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:16 IST" name="tc_003" finished-at="2026-01-02T18:12:19 IST" duration-ms="2904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_003 -->
+        <test-method signature="tc_004()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:19 IST" name="tc_004" finished-at="2026-01-02T18:12:21 IST" duration-ms="1872" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_004 -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:testcases.TestCases@206a70ef]" started-at="2026-01-02T18:12:21 IST" name="quitBrowser" finished-at="2026-01-02T18:12:21 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- testcases.TestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

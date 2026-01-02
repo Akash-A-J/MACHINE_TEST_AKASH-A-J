@@ -1,0 +1,45 @@
+package testcases;
+
+import java.io.IOException;
+
+import org.testng.Assert;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+
+import base.TestBase;
+import pages.LoginTest;
+import pages.SellerDashboard;
+import pages.Wrong;
+import utility.ExcelUtility;
+
+public class TestCases extends TestBase{
+	LoginTest obj;
+	SellerDashboard sobj;
+	Wrong wobj;
+	@BeforeClass
+	public void setup() {
+		obj=new LoginTest(driver);
+		sobj=new SellerDashboard(driver);
+	}
+	@Test
+	public void tc_001() throws IOException {
+		obj.signup();
+		obj.usrname(ExcelUtility.readExcel(0, 0));
+		obj.passw(ExcelUtility.readExcel(0, 1));
+		obj.clksignin();
+	}
+	@Test
+	public void tc_002() {
+		Assert.assertTrue(sobj.dashview());
+		sobj.dashclk();
+	}
+	
+	
+	@Test
+	public void tc_003() {
+		wobj.wsignup();
+		wobj.wusrname("akash");
+		wobj.wpassw("12akash12");
+		wobj.wclksignin();
+	}
+}

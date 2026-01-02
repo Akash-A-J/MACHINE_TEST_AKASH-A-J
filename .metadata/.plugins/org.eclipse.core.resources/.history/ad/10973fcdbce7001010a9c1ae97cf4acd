@@ -1,0 +1,17 @@
+package testcases;
+
+import base.TestBase;
+import pages.LoginTest;
+
+public class TestCases extends TestBase{
+	LoginTest obj;
+	public void setup() {
+		obj=new obj(driver);
+	}
+	public void tc_001() {
+		obj.signup();
+		obj.usrname("alex@example.com");
+		obj.passw("alex123");
+		obj.clksignin();
+	}
+}

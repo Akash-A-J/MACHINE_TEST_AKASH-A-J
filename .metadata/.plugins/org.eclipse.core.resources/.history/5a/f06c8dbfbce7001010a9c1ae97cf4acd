@@ -1,0 +1,11 @@
+package testcases;
+
+import base.TestBase;
+import pages.LoginTest;
+
+public class TestCases extends TestBase{
+	LoginTest obj;
+	public void setup() {
+		obj=new obj(driver);
+	}
+}
